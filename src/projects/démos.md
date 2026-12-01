@@ -5,8 +5,8 @@ client: Conservatoire Pierre Barbizet —Programme Démos Marseille — Philharm
 category: Identité visuelle, Affiches
 year: 2023,2024,2025, 2026
 lieu: Marseille
-cover: ''
-cover2: ''
+cover: /images/Demos Cover2.webp
+cover2: /images/Demos Cover1.webp
 colorSide: none
 cursorEmoji: 🦄
 developed: false
