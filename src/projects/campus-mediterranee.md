@@ -1,6 +1,6 @@
 ---
 title: Campus art Méditerranée
-order: 6
+order: 5
 client: Campus art Méditerranée
 category: Identité visuelle
 year: '2025'
