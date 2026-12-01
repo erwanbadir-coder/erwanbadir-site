@@ -68,8 +68,8 @@ images:
     video: ''
     alt: ''
     wide: false
-  - image: ''
+  - image: /images/Roll up conservatoire.webp
     video: ''
     alt: ''
-    wide: false
+    wide: true
 ---
