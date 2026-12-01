@@ -7,7 +7,7 @@ year: '2025'
 lieu: ''
 cover: /images/postertoberJ45.jpg
 cover2: /images/postertoberJ42.jpg
-colorSide: left
+colorSide: right
 cursorEmoji: 🦄
 developed: false
 context: PosterTober est un challenge créatif imaginé par Nicolas Cubi. Pendant 31 jours un brief fictif chaque jour pour la réalisation d'une affiche
