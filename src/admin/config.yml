@@ -90,7 +90,7 @@ collections:
         label: "Page Infos"
         file: "src/_data/infos.json"
         fields:
-          - { name: "intro", label: "Présentation", widget: "text" }
+          - { name: "intro", label: "Présentation", widget: "text", hint: "Pour qu'un mot devienne un emoji au survol, écris-le entre accolades avec son emoji : {Marseille|☀️} — ⌘⌃Espace sur Mac pour le sélecteur d'emoji." }
           - name: "clients"
             label: "Clients"
             widget: "list"
