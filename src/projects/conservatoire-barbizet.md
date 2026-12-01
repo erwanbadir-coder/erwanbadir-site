@@ -7,7 +7,7 @@ year: '2026'
 lieu: ''
 cover: /images/cpbm-livret-cover.webp
 cover2: /images/cpbm-cover2.webp
-colorSide: right
+colorSide: left
 cursorEmoji: 🎺
 developed: false
 context: L'identité visuelle du Conservatoire Pierre Barbizet de Marseille s'ancre dans une approche à la fois contextuelle, poétique et plurielle. Elle puise son inspiration dans l'architecture même du bâtiment, dans la diversité des disciplines artistiques qu'il accueille, ainsi que dans la lumière si singulière de Marseille.
