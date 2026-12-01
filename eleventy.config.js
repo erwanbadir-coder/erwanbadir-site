@@ -22,6 +22,14 @@ module.exports = function (eleventyConfig) {
     (str || "").split(/\n\s*\n/).filter((p) => p.trim())
   );
 
+  // Intro editable : {mot|emoji} -> mot gras qui devient l'emoji au survol.
+  eleventyConfig.addFilter("hovermoji", (str) => {
+    if (!str) return "";
+    const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    return esc(str).replace(/\{([^|{}]+)\|([^|{}]+)\}/g, (m, mot, emoji) =>
+      `<span class="hovermoji" data-emoji="${emoji.trim().replace(/"/g, "&quot;")}">${mot.trim()}</span>`);
+  });
+
   // SEO : nettoie et raccourcit un texte pour une meta description (~160 car.)
   eleventyConfig.addFilter("metaDesc", (str) => {
     if (!str) return "";
