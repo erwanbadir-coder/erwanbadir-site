@@ -8,9 +8,17 @@ lieu: Marseille
 cover: /images/Demos Cover2.webp
 cover2: /images/Demos Cover1.webp
 colorSide: left
-cursorEmoji: 🦄
-developed: false
-context: ''
+cursorEmoji: 🎻
+developed: true
+context: Création des supports de communications (Affiches, invitations) pour les représentations du programme Démos Marseille. Création de l'identité visuelle de ces événements.
 approach: ''
-images: []
+images:
+  - image: /images/Demos Cover2.webp
+    video: ''
+    alt: ''
+    wide: false
+  - image: ''
+    video: ''
+    alt: ''
+    wide: false
 ---
