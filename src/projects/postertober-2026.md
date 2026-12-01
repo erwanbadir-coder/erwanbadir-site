@@ -7,7 +7,7 @@ year: Octobre 2026
 lieu: ''
 cover: /images/Jardin 1-2-Caméra.webp
 cover2: /images/Utopialles.webp
-colorSide: left
+colorSide: right
 cursorEmoji: 🚀
 developed: true
 context: |-
