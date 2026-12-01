@@ -7,15 +7,7 @@ permalink: /infos/
 ---
 <div class="infos">
 
-  <p class="infos__intro">
-    Erwan Badir est designer graphique et directeur artistique basé à
-    <span class="hovermoji" data-emoji="☀️">Marseille</span>.
-    Il accompagne <span class="hovermoji" data-emoji="🏛️">institutions culturelles</span>,
-    studios et marques dans la création d'<span class="hovermoji" data-emoji="🎨">identités visuelles</span>,
-    d'<span class="hovermoji" data-emoji="🖼️">affiches</span>,
-    d'<span class="hovermoji" data-emoji="📚">éditions</span>
-    et de <span class="hovermoji" data-emoji="🧩">systèmes graphiques</span>.
-  </p>
+  <p class="infos__intro">{{ infos.intro | hovermoji | safe }}</p>
 
   <h2 class="infos__clients-title">Clients</h2>
 
