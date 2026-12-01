@@ -10,7 +10,9 @@ cover2: /images/Demos Cover1.webp
 colorSide: left
 cursorEmoji: 🎻
 developed: true
-context: Création des supports de communications (Affiches, invitations) pour les représentations du programme Démos Marseille. Création de l'identité visuelle de ces événements.
+context: |-
+  Création des supports de communications (Affiches, invitations) pour les représentations du programme Démos Marseille. 
+  Création de l'identité visuelle de ces événements.
 approach: ''
 images:
   - image: /images/Demos Cover2.webp
