@@ -7,7 +7,7 @@ year: 2023,2024,2025, 2026
 lieu: Marseille
 cover: /images/Demos Cover2.webp
 cover2: /images/Demos Cover1.webp
-colorSide: none
+colorSide: left
 cursorEmoji: 🦄
 developed: false
 context: ''
