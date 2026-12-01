@@ -68,4 +68,8 @@ images:
     video: ''
     alt: ''
     wide: false
+  - image: ''
+    video: ''
+    alt: ''
+    wide: false
 ---
