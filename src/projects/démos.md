@@ -17,8 +17,20 @@ images:
     video: ''
     alt: ''
     wide: false
-  - image: ''
+  - image: /images/Demos solo3.webp
     video: ''
     alt: ''
     wide: false
+  - image: /images/Demos Solo 2.webp
+    video: ''
+    alt: ''
+    wide: false
+  - image: /images/Demos Solo 1.webp
+    video: ''
+    alt: ''
+    wide: false
+  - image: /images/Demos 3 années.webp
+    video: ''
+    alt: ''
+    wide: true
 ---
