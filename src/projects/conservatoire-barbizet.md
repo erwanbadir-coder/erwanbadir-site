@@ -1,6 +1,6 @@
 ---
 title: Conservatoire Pierre Barbizet
-order: 4
+order: 1
 client: Conservatoire Pierre Barbizet de Marseille
 category: Identité visuelle
 year: '2026'
