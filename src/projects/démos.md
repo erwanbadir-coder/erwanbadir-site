@@ -1,6 +1,6 @@
 ---
 title: Démos
-order: 10
+order: 7
 client: Conservatoire Pierre Barbizet —Programme Démos Marseille — Philharmonie de Paris
 category: Identité visuelle, Affiches
 year: 2023,2024,2025, 2026
