@@ -26,6 +26,14 @@ images:
     alt: ''
     wide: false
   - image: ''
+    video: /images/Story2-1080x1920-web.mp4
+    alt: ''
+    wide: false
+  - image: /images/La nuit du conservatoire 2025 Situ 1.webp
+    video: ''
+    alt: ''
+    wide: false
+  - image: /images/La nuit du conservatoire 2026 Situ 1.webp
     video: ''
     alt: ''
     wide: false
