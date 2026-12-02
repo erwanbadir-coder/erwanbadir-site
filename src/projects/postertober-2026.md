@@ -1,6 +1,6 @@
 ---
 title: PosterTober 2026
-order: 6
+order: 1
 client: Projet personnel
 category: Affiches
 year: Octobre 2026
