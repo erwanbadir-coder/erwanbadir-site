@@ -26,5 +26,5 @@ images:
   - image: ''
     video: /images/1080x1920-Story-web_1.mp4
     alt: ''
-    wide: true
+    wide: false
 ---
