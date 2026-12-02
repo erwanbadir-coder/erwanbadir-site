@@ -6,7 +6,7 @@ category: Identité visuelle
 year: '2025'
 lieu: ''
 cover: /images/Campus-art-mediterranee-cover.webp
-cover2: /images/projects/campus-mediterranee-cover2.jpg
+cover2: /images/Campus Cover2.webp
 colorSide: right
 cursorEmoji: 🦄
 developed: true
