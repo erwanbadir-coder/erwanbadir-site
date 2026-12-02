@@ -2,15 +2,15 @@
 title: ESDAC — Journée Portes Ouvertes
 order: 3
 client: ESDAC Marseille
-category: Identité visuelle / Affiches
+category: Affiches
 year: '2026'
-lieu: ''
+lieu: Marseille
 cover: /images/esdac-jpo2026-cover2.webp
 cover2: /images/esdac-jpo2026-cover.webp
 colorSide: right
 cursorEmoji: 🦄
-developed: false
-context: ''
+developed: true
+context: "Création d'une série d'affiches pour la journée portes ouvertes de l'école. Chaque visuel est différent, mais tous poursuivent la même idée : évoquer les différentes spécialités qui y sont enseignées."
 approach: ''
 images:
   - image: ''
