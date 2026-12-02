@@ -12,5 +12,17 @@ cursorEmoji: 🦄
 developed: false
 context: ''
 approach: ''
-images: []
+images:
+  - image: /images/La nuit du conservatoire- 2026 1.jpg
+    video: ''
+    alt: ''
+    wide: false
+  - image: /images/La nuit du Conservatoire 2026-2`.jpg
+    video: ''
+    alt: ''
+    wide: false
+  - image: ''
+    video: ''
+    alt: ''
+    wide: false
 ---
