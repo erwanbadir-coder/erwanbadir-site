@@ -10,7 +10,7 @@ cover2: /images/la-nuit-du-conservatoire-cover2.webp
 colorSide: left
 cursorEmoji: 🦄
 developed: true
-context: "La Nuit du Conservatoire est l'événement annuel du Conservatoire de Marseille. L'enjeu : créer une identité graphique propre à l'événement, tout en la faisant dialoguer avec celle du Conservatoire. Affiches, programmes en risographie et visuels pour les réseaux sociaux."
+context: "La Nuit du Conservatoire est l'événement annuel du Conservatoire de Marseille. L'identité, propre à l'événement, dialogue avec celle du Conservatoire : elle traduit la nuit par le flou et le mouvement — ces lumières troubles que l'on perçoit dans la fatigue d'une fin de soirée —, entre touches de néon et teintes saturées de fin de journée. Déclinaison en affiches, programmes en risographie et visuels pour les réseaux sociaux."
 approach: ''
 images:
   - image: /images/La nuit du conservatoire- 2026 1.jpg
