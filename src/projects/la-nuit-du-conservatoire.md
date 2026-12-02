@@ -1,6 +1,6 @@
 ---
 title: La nuit du conservatoire
-order: 5
+order: 6
 client: Conservatoire Pierre Barbizet de Marseille
 category: Identité visuelle
 year: ''
