@@ -5,8 +5,8 @@ client: Conservatoire Pierre Barbizet de Marseille
 category: Identité visuelle
 year: '2026'
 lieu: ''
-cover: /images/cpbm-livret-cover.webp
-cover2: /images/cpbm-cover2.webp
+cover: /images/cpbm_ciel-du-20-septembre-7-h-15.svg
+cover2: /images/cpbm-livret-cover.webp
 colorSide: left
 cursorEmoji: 🎺
 developed: true
