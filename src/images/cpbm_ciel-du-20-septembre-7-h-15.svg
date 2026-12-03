@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420">
+<title>CPBM — ciel du 20 septembre, 7 h 15</title>
+<defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#35498c"/><stop offset="20%" stop-color="#3c63a3"/><stop offset="40%" stop-color="#6092cc"/><stop offset="60%" stop-color="#a0b2eb"/><stop offset="80%" stop-color="#f1c1f1"/><stop offset="100%" stop-color="#d09291"/></linearGradient></defs>
+<rect width="297" height="420" fill="url(#ciel)"/>
+</svg>
