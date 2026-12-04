@@ -1,6 +1,6 @@
 ---
 title: Beaux-arts de Marseille
-order: 9
+order: 12
 client: Beaux-arts de Marseille
 category: Edition
 year: 2018-2019
