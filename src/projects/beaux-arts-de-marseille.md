@@ -29,6 +29,10 @@ images:
     video: ''
     alt: ''
     wide: false
+  - image: /images/La relève 1.webp
+    video: ''
+    alt: ''
+    wide: false
   - image: /images/Table de 13- 2.webp
     video: ''
     alt: ''
